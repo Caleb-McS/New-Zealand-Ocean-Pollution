@@ -1,6 +1,6 @@
 #icon {
     width: 10%;
-    border-radius: 50px;
+    border-radius: 500px;
 
 }
 
@@ -19,18 +19,62 @@ body {
     text-align: center;
     padding-top: 50px;
     font-style: bold;
+    font-size: 50px;
+    text-shadow: 15px 15px 10px #00000080;
 }
 
 nav a{
     text-decoration: none;
     display: inline-block;
-    width: 120px;
-    padding: 15px 0px;
+    width: 500px;
+    padding: 25px 5px;
     color: #ffffff;
     font-weight: bold;
     background-color: #36d3e7;
+    border-radius: 20px;
+    font-size: 40px;
 }
 
 nav a:hover {
-    background-color: #1097a8;
+    background-image: url(water_no_trash.jpg);
+    background-size: 100%;
+}
+
+footer {
+    background-color: #e9d4a6;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+header {
+    padding-bottom: 15px;
+    padding-top: 15px;
+}
+
+#index a:hover{
+    background-image: url(trash_water_fizz.jpg);
+    background-size: 100%;
+    color: #000000;
+}
+
+#stats a:hover{
+    background-image: url(Hand\ holding\ trash.jpg);
+    background-size: 100%;
+    color: #ffffff;
+}
+
+#examples a:hover{
+    background-image: url(water_no_trash.jpg);
+    background-size: 100%;
+    color: #000000;    
+}
+
+.three-column{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    width: 80%;
+    margin: auto;
+    margin-top: 5px;
+    margin-bottom: 5px;
 }
