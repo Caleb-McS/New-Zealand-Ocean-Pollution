@@ -1,10 +1,4 @@
-#icon {
-    width: 10%;
-    border-radius: 500px;
-
-}
-
-body {
+ body {
     background-color: #78efff;
     color: black;
     font-family:Arial, Helvetica, sans-serif;
@@ -15,12 +9,14 @@ body {
     background-image: url(trash_water_fizz.jpg);
     background-size: cover;
     background-position: center;
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50px;
     height: 300px;
     text-align: center;
     padding-top: 50px;
     font-style: bold;
     font-size: 50px;
-    text-shadow: 15px 15px 10px #00000080;
+    text-shadow: 15px 15px 15px #00000080;
 }
 
 nav a{
@@ -44,6 +40,8 @@ footer {
     background-color: #e9d4a6;
     padding-top: 30px;
     padding-bottom: 30px;
+    border-bottom-left-radius: 50px;
+    border-bottom-right-radius: 50px;
 }
 
 header {
