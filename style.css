@@ -19,6 +19,34 @@
     text-shadow: 15px 15px 15px #00000080;
 }
 
+#hero_stat {
+    background-image: url(bag_water.webp);
+    background-size: cover;
+    background-position: center;
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50px;
+    height: 300px;
+    text-align: center;
+    padding-top: 50px;
+    font-style: bold;
+    font-size: 50px;
+    text-shadow: 15px 15px 15px #00000080;
+}
+
+#hero_exam {
+    background-image: url(mount.jpg);
+    background-size: cover;
+    background-position: center;
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50px;
+    height: 300px;
+    text-align: center;
+    padding-top: 50px;
+    font-style: bold;
+    font-size: 50px;
+    text-shadow: 15px 15px 15px #00000080;
+}
+
 nav a{
     text-decoration: none;
     display: inline-block;
@@ -49,25 +77,25 @@ header {
     padding-top: 15px;
 }
 
-#index a:hover{
+#index a:hover {
     background-image: url(trash_water_fizz.jpg);
     background-size: 100%;
     color: #000000;
 }
 
-#stats a:hover{
-    background-image: url(Hand\ holding\ trash.jpg);
+#stats a:hover {
+    background-image: url(bag_water.webp);
     background-size: 100%;
-    color: #ffffff;
+    color: #000000;
 }
 
-#examples a:hover{
-    background-image: url(water_no_trash.jpg);
+#examples a:hover {
+    background-image: url(mount.jpg);
     background-size: 100%;
     color: #000000;    
 }
 
-.three-column{
+.three-column {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 15px;
@@ -75,4 +103,18 @@ header {
     margin: auto;
     margin-top: 5px;
     margin-bottom: 5px;
+}
+
+.one-two {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    width: 80%;
+    margin: auto;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+#roc-w {
+    width: 100%;
 }
