@@ -1,5 +1,5 @@
  body {
-    background-color: #78efff;
+    background-color: #0046af;
     color: black;
     font-family:Arial, Helvetica, sans-serif;
     text-align: center;
@@ -68,8 +68,6 @@ footer {
     background-color: #e9d4a6;
     padding-top: 30px;
     padding-bottom: 30px;
-    border-bottom-left-radius: 50px;
-    border-bottom-right-radius: 50px;
 }
 
 header {
@@ -109,12 +107,39 @@ header {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 15px;
-    width: 80%;
-    margin: auto;
+    width: auto;
     margin-top: 5px;
     margin-bottom: 5px;
 }
 
 #roc-w {
-    width: 100%;
+    width: 150%;
+    border-top-right-radius: 50px;
+    border-bottom-right-radius: 50px;
+    align-content: center;
+}
+
+#roc-w-t {
+    width: 150%;
+    font-size: 100px;
+    text-align: right;
+}
+
+p {
+    font-size: 20px;
+    text-align: justify;
+    color: white;
+}
+
+.footer {
+    font-size: 15px;
+    text-align: center;
+}
+
+* {
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    margin: 0;
+    padding: 0;
 }
